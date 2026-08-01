@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pavithira · Frontend Developer</title>
+
+  <!-- Google Font & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,800&display=swap" rel="stylesheet">
+   <link rel="icon" type="image/png" href="assets/profile.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23b8860b'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/></svg>" />
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true"><div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Primary">
+  <div class="brand">Pavithira.dev</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+        </svg>
+      </button>
+    </li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<!-- ===== IMPRESSIVE HERO – NO GLASS, BOLD, ATTRACTIVE ===== -->
+<section class="hero-impressive">
+  <div class="hero-inner">
+
+    <!-- LEFT: TEXT + CTA -->
+    <div class="hero-text">
+
+      <!-- name -->
+      <h1 class="hero-name">
+        Pavithira <span>Nilavalagan</span>
+        <span class="cursor-dot"></span>
+      </h1>
+
+      <!-- role -->
+      <div class="hero-role">
+        <i class="fas fa-bolt"></i> Frontend Developer
+       
+        
+      </div>
+
+      <!-- description -->
+      <div class="hero-description" style="text-align: justify;">
+        Crafting bold, human-centered interfaces with precision and personality. 
+        I turn complex problems into fluid, memorable web experiences.
+      </div>
+
+      <!-- stats -->
+      <div class="hero-highlight-stats">
+        <div class="stat-item">
+          <span class="stat-number"><span class="gold">1</span>+</span>
+          <span class="stat-label">hands‑on</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number"><span class="gold">8</span>+</span>
+          <span class="stat-label">live projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number"><span class="gold">10</span>+</span>
+          <span class="stat-label">tech stack</span>
+        </div>
+      </div>
+
+      <!-- CTA group -->
+      <div class="hero-cta-group">
+        <button class="btn-primary" onclick="window.location.href='#projects'">
+          <i class="fas fa-arrow-right"></i> Explore work
+        </button>
+        <button class="btn-outline" onclick="window.location.href='#contact'">
+          <i class="fas fa-paper-plane"></i> Let's talk
+        </button>
+      </div>
+
+
+    </div>
+
+    <!-- RIGHT: IMAGE + FLOATING ELEMENTS -->
+    <div class="hero-visual">
+      <div class="hero-image-wrapper">
+        <img src="assets/profile.png" alt="Pavithira – frontend developer" loading="lazy">
+      </div>
+
+      <!-- decorative dot grid (abstract) -->
+      <div class="dot-grid" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="padding: 70px 20px; background: var(--bg);">
+  <div style="max-width: 1200px; margin: 0 auto;">
+
+    <!-- SECTION HEADER -->
+    <div style="text-align: center; margin-bottom: 50px;">
+      <span style="background: var(--accent); color: white; padding: 4px 20px; border-radius: 40px; font-size: 0.8rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;">Get to Know Me</span>
+      <h2 style="color: var(--text); font-size: 2.6rem; font-weight: 800; letter-spacing: -1px; margin-top: 12px;">
+        About <span style="color: var(--accent);">Pavithira</span>
+      </h2>
+      <div style="width: 60px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 4px;"></div>
+    </div>
+
+    <!-- HERO CARD: full-width magazine style -->
+    <div style="background: var(--surface); border-radius: 40px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1.4fr; gap: 0;">
+
+      <!-- LEFT: image + overlay text -->
+      <div style="position: relative; min-height: 420px; background: var(--bg);">
+        <img src="assets/profile.png"
+             alt="Pavithira"
+             style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, var(--surface), transparent); padding: 40px 30px 24px;">
+          
+        </div>
+      </div>
+
+      <!-- RIGHT: content -->
+      <div style="padding: 40px 38px; display: flex; flex-direction: column; justify-content: center;">
+        <h3 style="font-size: 2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 4px; color: var(--accent);">
+          Pavithira Nilavalagan
+        </h3>
+        <p style="font-size: 1rem; font-weight: 500; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.5px;">
+          <i class="fas fa-code" style="color: var(--accent); margin-right: 6px;"></i> Frontend Developer
+        </p>
+        <p style="line-height: 1.8; margin-bottom: 20px; text-align: justify; font-size: 0.95rem;">
+          I'm a <strong style="color: var(--accent);">creative frontend developer</strong> who loves crafting digital experiences 
+          that are both visually stunning and intuitively functional. With a strong foundation in modern web technologies 
+          and a Master's in Computer Application, I bridge the gap between design and development.
+        </p>
+        <p style="line-height: 1.8; margin-bottom: 24px; text-align: justify; font-size: 0.95rem; opacity: 0.9;">
+          My approach combines <strong>clean code</strong> with <strong>user-centered design</strong> because every pixel 
+          should tell a story. When I'm not coding, you'll find me exploring new places, experimenting with recipes, 
+          or diving into the latest tech trends.
+        </p>
+
+        <!-- stats row -->
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border-top: 2px solid var(--border); padding-top: 20px;">
+          <div>
+            <div style="font-size: 1.6rem; font-weight: 800; color: var(--accent);">1+</div>
+            <div style="font-size: 0.8rem; opacity: 0.7;">Fresher</div>
+          </div>
+          <div>
+            <div style="font-size: 1.6rem; font-weight: 800; color: var(--accent);">8+</div>
+            <div style="font-size: 0.8rem; opacity: 0.7;">Projects Delivered</div>
+          </div>
+          <div>
+            <div style="font-size: 1.6rem; font-weight: 800; color: var(--accent);">10+</div>
+            <div style="font-size: 0.8rem; opacity: 0.7;">Tech Stack</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM GRID: personal details + skill wheel (visual) -->
+    
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 style="text-align:center; color:var(--accent);">Tech Stack</h2>
+   <div style="width: 60px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 4px;"></div>
+  <div class="skills-grid">
+    <div class="skill-icon"><i class="fab fa-html5"></i><span>HTML5</span></div>
+    <div class="skill-icon"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+    <div class="skill-icon"><i class="fab fa-js"></i><span>JavaScript</span></div>
+    <div class="skill-icon"><i class="fab fa-react"></i><span>React</span></div>
+    <div class="skill-icon"><i class="fab fa-sass"></i><span>SASS</span></div>
+    <div class="skill-icon"><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+    <div class="skill-icon">
+      <svg class="tailwind-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.001 4.8C8.801 4.8 6.601 6.6 5.401 9.6c1.2-1.8 2.7-2.7 4.5-2.7 0.9 0 1.65 0.45 2.4 1.2 0.9 0.9 1.95 1.95 4.2 1.95 3.3 0 5.4-1.8 6.6-4.8-1.2 1.8-2.7 2.7-4.5 2.7-0.9 0-1.65-0.45-2.4-1.2-0.9-0.9-1.95-1.95-4.2-1.95zM6.001 12C2.801 12 0.601 13.8 -0.599 16.8c1.2-1.8 2.7-2.7 4.5-2.7 0.9 0 1.65 0.45 2.4 1.2 0.9 0.9 1.95 1.95 4.2 1.95 3.3 0 5.4-1.8 6.6-4.8-1.2 1.8-2.7 2.7-4.5 2.7-0.9 0-1.65-0.45-2.4-1.2-0.9-0.9-1.95-1.95-4.2-1.95z"/>
+      </svg>
+      <span>Tailwind</span>
+    </div>
+    <div class="skill-icon"><i class="fab fa-git-alt"></i><span>Git</span></div>
+    <div class="skill-icon"><i class="fab fa-github"></i><span>GitHub</span></div>
+    <div class="skill-icon"><i class="fab fa-figma"></i><span>Figma</span></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE : 3 cards with image & popup on click -->
+<section id="experience">
+  <h2 style="text-align:center; color:var(--accent); margin-bottom:10px;">Experience</h2>
+   <div style="width: 60px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 4px;margin-bottom:20px;"></div>
+  <div class="exp-grid">
+
+    <!-- Card 1 -->
+    <div class="exp-card" data-exp="0">
+      <img src="assets/prodigy.png" alt="Prodigy Infotech">
+      <div class="exp-body">
+        <h3>Web Development Intern</h3>
+        <div class="exp-org">Prodigy Infotech · Remote</div>
+        <span class="exp-date">November 2025</span>
+        
+        <div class="exp-tag"><i class="fas fa-arrow-right"></i> Click to view details</div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="exp-card" data-exp="1">
+      <img src="assets/infyro.png" alt="SonarFusionNet">
+      <div class="exp-body">
+        <h3>Full Stack Web Development Intern</h3>
+        <div class="exp-org">Infyro · Trichy</div>
+        <span class="exp-date">December 2025</span>
+       
+        <div class="exp-tag"><i class="fas fa-arrow-right"></i> Click to view details</div>
+      </div>
+    </div>
+
+    <!-- Card 3 : additional experience to make 3 boxes -->
+    <div class="exp-card" data-exp="2">
+      <img src="assets/besant.png" alt="Freelance">
+      <div class="exp-body">
+        <h3>Python Full Stack Developer Intern</h3>
+        <div class="exp-org">Besant Technologies · Chennai</div>
+        <span class="exp-date">Mar 2026 - July 2026</span>
+        
+        <div class="exp-tag"><i class="fas fa-arrow-right"></i> Click to view details</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- POPUP OVERLAY (hidden by default) -->
+<div class="popup-overlay" id="expPopup">
+  <div class="popup-box">
+    <button class="close-popup" id="closePopup">&times;</button>
+    <img id="popupImg" class="popup-img" src="" alt="experience detail">
+    <h3 id="popupTitle"></h3>
+    <div class="popup-org" id="popupOrg"></div>
+    <div class="popup-date" id="popupDate"></div>
+    <ul id="popupList"></ul>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<section id="projects" class="container">
+  <h2 style="text-align:center; color:var(--accent); padding-bottom:5px;margin-bottom:5px;">Projects</h2>
+  <div style="width: 60px; height: 4px; background: var(--accent); margin: 12px auto 0; border-radius: 4px;margin-bottom:20px;"></div>
+  <div class="projects-grid">
+    <a href="https://pavithira-nilavalagan.github.io/coffee_house/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/coffee_house.png" alt="Coffee House"><div class="pbody"><h3 style="color:var(--accent);">Coffee House</h3><p>Interactive menu, ordering &amp; table reservation UI with React.</p></div></article>
+    </a>
+    <a href="https://pavithira-nilavalagan.github.io/trackify/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/trackify.png" alt="Trackify"><div class="pbody"><h3 style="color:var(--accent);">Trackify</h3><p>Stopwatch, lap tracker &amp; progress charts using Chart.js.</p></div></article>
+    </a>
+    <a href="https://pavithira-nilavalagan.github.io/x-o-arena/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/x-o_arena.png" alt="X-O Arena"><div class="pbody"><h3 style="color:var(--accent);">X-O Arena</h3><p>Tic-Tac-Toe with bot AI, friends &amp; difficulty levels.</p></div></article>
+    </a>
+    <a href="https://pavithira-nilavalagan.github.io/skyra/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/skyra.png" alt="Skyra"><div class="pbody"><h3 style="color:var(--accent);">Skyra</h3><p>Real-time weather, interactive maps &amp; temperature trends.</p></div></article>
+    </a>
+
+    <a href="https://pavithira-nilavalagan.github.io/garena/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/garena.png" alt="Skyra"><div class="pbody"><h3 style="color:var(--accent);">Garena</h3><p>Free Fire garena platform survival in masters.</p></div></article>
+    </a>
+
+    <a href="https://hireiq-i9qq.onrender.com/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/hireiq.png" alt="Skyra"><div class="pbody"><h3 style="color:var(--accent);">HireIQ</h3><p>Real-time resume analysis based job description and ai suggested.</p></div></article>
+    </a>
+
+    <a href="https://pavithira-nilavalagan.github.io/nilanova/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/nilanova.png" alt="Skyra"><div class="pbody"><h3 style="color:var(--accent);">Nilanova</h3><p>Real-time E-Commerce Application clone of an amazon</p></div></article>
+    </a>
+
+    <a href="https://resumatriix.onrender.com/" target="_blank" class="project-link">
+      <article class="project"><img src="assets/resumatrix.png" alt="Skyra" ><div class="pbody"><h3 style="color:var(--accent);">Resumatrix</h3><p>Built and create ATS Friendly Resumes through AI.</p></div></article>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 style="text-align:center; color:var(--accent); padding-bottom:40px;">Let's Connect</h2>
+  
+  <div class="icon-slider" style="position:relative; width:280px; margin:auto; text-align:center;">
+    <button id="prevIcon" style="position:absolute; left:-50px; top:50%; transform:translateY(-50%); font-size:2.8rem; background:none; border:none; cursor:pointer; color:var(--accent);">&#8592;</button>
+    <div id="iconContainer" style="font-size:6rem; height:100px; display:flex; align-items:center; justify-content:center;">
+      <a href="https://www.linkedin.com/in/pavithiranilavalagan" target="_blank" style="color:var(--text);"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <button id="nextIcon" style="position:absolute; right:-50px; top:50%; transform:translateY(-50%); font-size:2.8rem; background:none; border:none; cursor:pointer; color:var(--accent);">&#8594;</button>
+  </div>
+</section>
+
+<footer style="background:var(--surface); color:var(--text); padding:40px 20px; text-align:center; border-top:1px solid var(--border);">
+  <h4 style="margin-bottom:20px;">Inspiring · Innovating · <span style="color:var(--accent);">Code</span> &amp; <span style="color:var(--accent);">Design</span></h4>
+  <div style="margin-bottom:20px; font-size:15px;">
+    <a href="#" id="backToTop" style="color:var(--accent); margin:0 10px;">Back to Top</a> |
+    <a href="mailto:pavithiranilavalagan@gmail.com" style="color:var(--accent); margin:0 10px;">Say Hello</a> |
+    <a href="assets/resume.pdf" style="color:var(--accent); margin:0 10px;">Resume</a>
+  </div>
+  <p>Made with ❤️ and <span style="color:var(--accent);">&lt;/&gt;</span> by Pavithira Nilavalagan</p>
+  <p>© <span id="year"></span> · Built with HTML, CSS &amp; JS</p>
+</footer>
+
+<script src="script.js">
+  
+</script>
+</body>
+</html>
